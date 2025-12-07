@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="op_black">#0A0A0A</color>
+    <color name="op_dark_gray">#161616</color>
+    <color name="op_red">#C62828</color>
+    <color name="op_gold">#FFD700</color>
+    <color name="op_white">#FFFFFF</color>
+
+    <color name="md_theme_primary">#C62828</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+
+    <color name="md_theme_secondary">#FFD700</color>
+    <color name="md_theme_onSecondary">#000000</color>
+
+    <color name="md_theme_background">#0A0A0A</color>
+    <color name="md_theme_onBackground">#FFFFFF</color>
+
+    <color name="md_theme_surface">#161616</color>
+    <color name="md_theme_onSurface">#FFFFFF</color>
+
+    <color name="dark_bg">#0D0D0F</color>
+    <color name="dark_red">#7A0A0A</color>
+    <color name="gold">#E8C465</color>
+    <color name="red_glow">#B81717</color>
+
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_bottom"
+    app:startDestination="@id/charactersFragment">
+
+    <fragment
+        android:id="@+id/charactersFragment"
+        android:name="com.extra.opexplorer.ui.OP.characters.CharactersFragment"
+        android:label="Personajes" />
+    <fragment
+        android:id="@+id/crewsFragment"
+        android:name="com.extra.opexplorer.ui.OP.crews.CrewsFragment"
+        android:label="Tripulaciones" />
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.extra.opexplorer.ui.OP.fruit.FavoritesFragment"
+        android:label="Favoritos" />
+</navigation>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/snkLocationsFragment"
+        android:title="Lugares"
+        android:icon="@drawable/ic_loc" />
+
+    <item
+        android:id="@+id/snkCharactersFragment"
+        android:title="Personajes"
+        android:icon="@drawable/ic_character" />
+
+    <item
+        android:id="@+id/snkTitansFragment"
+        android:title="Titanes"
+        android:icon="@drawable/ic_titan" />
+
+</menu>

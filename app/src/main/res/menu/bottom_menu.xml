@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/crewsFragment"
+        android:title="Tripulaciones"
+        android:icon="@drawable/ic_crew" />
+
+    <item
+        android:id="@+id/charactersFragment"
+        android:title="Personajes"
+        android:icon="@drawable/ic_character" />
+
+    <item
+        android:id="@+id/favoritesFragment"
+        android:title="Favoritos"
+        android:icon="@drawable/ic_favorite" />
+
+</menu>

@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.OPExplorer" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Fondo global oscuro -->
+        <item name="android:windowBackground">@color/dark_bg</item>
+        <item name="android:colorBackground">@color/dark_bg</item>
+
+        <!-- Colores de texto globales -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">@color/dark_bg</item>
+        <item name="android:statusBarColor">@color/dark_bg</item>
+
+        <!-- Fuente global -->
+        <item name="android:fontFamily">@font/bebas_neue_regular</item>
+
+        <!-- Color primario y secundario estilo One Piece -->
+        <item name="colorPrimary">@color/dark_red</item>
+        <item name="colorPrimaryVariant">@color/red_glow</item>
+        <item name="colorSecondary">@color/gold</item>
+    </style>
+
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_bottom_snk"
+    app:startDestination="@id/snkCharactersFragment">
+
+    <fragment
+        android:id="@+id/snkCharactersFragment"
+        android:name="com.extra.opexplorer.ui.SNK.characters.snkCharactersFragment"
+        android:label="Personajes" />
+    <fragment
+        android:id="@+id/snkLocationsFragment"
+        android:name="com.extra.opexplorer.ui.SNK.locations.snkLocationsFragment"
+        android:label="Lugares" />
+    <fragment
+        android:id="@+id/snkTitansFragment"
+        android:name="com.extra.opexplorer.ui.SNK.titans.snkTitansFragment"
+        android:label="Titanes" />
+</navigation>

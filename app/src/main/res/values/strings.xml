@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">OP Explorer</string>
+    <string name="no_data">Not Signed In</string>
+    <string name="sign_in">Iniciar sesión</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="login">Entrar</string>
+
+    <string name="dont_have_account">¿No tienes una cuenta?</string>
+    <string name="already_have_account">¿Ya tienes una cuenta?</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="create_account">Crear cuenta</string>
+    <string name="client_id">1024391157854-t20t60j4gqc0a51udpbg7nru0jco0qsq.apps.googleusercontent.com</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="name">Nombre</string>
+    <string name="username">Nombre de usuario</string>
+</resources>

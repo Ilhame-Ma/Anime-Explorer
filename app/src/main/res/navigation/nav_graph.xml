@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/charactersFragment">
+
+    <fragment
+        android:id="@+id/charactersFragment"
+        android:name="com.extra.opexplorer.ui.OP.characters.CharactersFragment"
+        android:label="Characters">
+        <action
+            android:id="@+id/action_charactersFragment_to_characterDetailFragment"
+            app:destination="@id/characterDetailFragment" />
+        <action
+            android:id="@+id/action_charactersFragment_to_crewsFragment"
+            app:destination="@id/crewsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/characterDetailFragment"
+        android:name="com.extra.opexplorer.ui.OP.characters.CharacterDetailFragment"
+        android:label="Character Detail">
+        <argument
+            android:name="id"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/crewsFragment"
+        android:name="com.extra.opexplorer.ui.OP.crews.CrewsFragment"
+        android:label="Crews">
+        <action
+            android:id="@+id/action_crewsFragment_to_crewDetailFragment"
+            app:destination="@id/crewDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/crewDetailFragment"
+        android:name="com.extra.opexplorer.ui.OP.crews.CrewDetailFragment"
+        android:label="Crew Detail">
+        <argument
+            android:name="id"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.extra.opexplorer.ui.OP.fruit.FavoritesFragment"
+        android:label="fragment_favorites"
+        tools:layout="@layout/fragment_favorites" >
+        <action
+            android:id="@+id/action_favoritesFragment_to_fruitSearchFragment"
+            app:destination="@id/fruitSearchFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/fruitDetailFragment"
+        android:name="com.extra.opexplorer.ui.OP.fruit.FruitDetailFragment"
+        android:label="fragment_fruit_detail"
+        tools:layout="@layout/fragment_fruit_detail" />
+    <fragment
+        android:id="@+id/fruitSearchFragment"
+        android:name="com.extra.opexplorer.ui.OP.fruit.FruitSearchFragment"
+        android:label="fragment_fruit_search"
+        tools:layout="@layout/fragment_fruit_search" />
+
+</navigation>

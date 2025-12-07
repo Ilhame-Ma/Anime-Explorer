@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/snk_nav_graph"
+    app:startDestination="@id/snkCharactersFragment">
+
+    <fragment
+        android:id="@+id/snkCharactersFragment"
+        android:name="com.extra.opexplorer.ui.SNK.characters.snkCharactersFragment"
+        android:label="fragment_snk_characters"
+        tools:layout="@layout/fragment_snk_characters" >
+        <action
+            android:id="@+id/action_snkCharactersFragment_to_snkCharacterDetailFragment"
+            app:destination="@id/snkCharacterDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/snkLocationsFragment"
+        android:name="com.extra.opexplorer.ui.SNK.locations.snkLocationsFragment"
+        android:label="fragment_snk_locations"
+        tools:layout="@layout/fragment_snk_locations" >
+        <action
+            android:id="@+id/action_snkLocationsFragment_to_snkLocationDetailFragment"
+            app:destination="@id/snkLocationDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/snkTitansFragment"
+        android:name="com.extra.opexplorer.ui.SNK.titans.snkTitansFragment"
+        android:label="fragment_snk_titans"
+        tools:layout="@layout/fragment_snk_titans" >
+        <action
+            android:id="@+id/action_snkTitansFragment_to_snkTitanDetailFragment"
+            app:destination="@id/snkTitanDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/snkCharacterDetailFragment"
+        android:name="com.extra.opexplorer.ui.SNK.characters.snkCharacterDetailFragment"
+        android:label="fragment_snk_character_detail"
+        tools:layout="@layout/fragment_snk_character_detail" />
+    <fragment
+        android:id="@+id/snkLocationDetailFragment"
+        android:name="com.extra.opexplorer.ui.SNK.locations.snkLocationDetailFragment"
+        android:label="fragment_snk_location_detail"
+        tools:layout="@layout/fragment_snk_location_detail" />
+    <fragment
+        android:id="@+id/snkTitanDetailFragment"
+        android:name="com.extra.opexplorer.ui.SNK.titans.snkTitanDetailFragment"
+        android:label="fragment_snk_titan_detail"
+        tools:layout="@layout/fragment_snk_titan_detail" />
+</navigation>
